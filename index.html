@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>Muhammad Rizky Sahputra | Developer, Programmer & Digital Creator</title>
+  <meta name="description" content="Portofolio Muhammad Rizky Sahputra — developer, programmer, dan digital creator. Bot WhatsApp & Telegram, web experiments, dan project digital berbasis JavaScript.">
+  <meta name="author" content="Muhammad Rizky Sahputra">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Rizky Sahputra | Portfolio">
+  <meta property="og:description" content="Developer, programmer, dan digital creator. Lihat project dan hubungi saya.">
+  <meta property="og:image" content="foto.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080808'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%23f5f5f5'%3EYTH%3C/text%3E%3Ccircle cx='51' cy='45' r='4' fill='%23ffffff'/%3E%3C/svg%3E">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Rizky Sahputra",
+    "jobTitle": "Developer",
+    "image": "foto.jpg",
+    "sameAs": ["https://instagram.com/Rizky_kakek01", "https://t.me/RizkyIsCrime"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.intro{display:none!important}.in{opacity:1!important;transform:none!important;animation:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="intro-active">
+  <!-- RizkyyInformation: animasi intro -->
+  <div class="intro rizkyy-information" id="intro" role="dialog" aria-label="Intro RizkyyInformation">
+    <div class="intro-stage" id="introStage">
+      <h2 class="intro-text" id="introText" aria-label="Rizkyy Information">
+        <span class="intro-line" data-text="Rizkyy"></span>
+        <span class="intro-line intro-line-dim" data-text="Information"></span>
+      </h2>
+      <div class="star-layer" id="starLayer" aria-hidden="true"></div>
+    </div>
+    <button class="intro-skip glass-button" id="introSkip" type="button">Skip <span aria-hidden="true">›</span></button>
+  </div>
+
+  <!-- Filter efek tinta hitam (dipakai saat foto ditahan) -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="4" result="n">
+        <animate attributeName="baseFrequency" dur="2.4s" values="0.012 0.02;0.02 0.032;0.012 0.02" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <!-- Pembiasan halus untuk panel liquid glass (Chrome/Edge) -->
+    <filter id="lg-warp" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009 0.013" numOctaves="1" seed="7" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Kembali ke beranda">YTH<span>.</span></a>
+    <nav class="nav-glass" aria-label="Navigasi utama">
+      <a href="#about">About</a>
+      <a href="#projects">Project</a>
+      <a href="#skills">Skill</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="top-note"><i></i> OPEN TO COLLAB</span>
+  </header>
+
+  <main id="main">
+    <div class="hero-screen panel">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow in" style="--d:0"><span class="eyebrow-line"></span> HELLO, WELCOME TO MY SPACE</p>
+        <h1 class="in" style="--d:1">Muhammad Rizky <span>Sahputra.</span></h1>
+        <p class="hero-role in" style="--d:2">Developer <b>·</b> Programmer <b>·</b> Digital Creator</p>
+        <p class="hero-description in" style="--d:3">
+          Saya senang mengeksplorasi dunia teknologi, mempelajari hal baru,
+          dan mengubah ide menjadi karya digital. Bagi saya, setiap project
+          adalah kesempatan untuk berkembang, bereksperimen, dan menciptakan
+          sesuatu yang punya nilai.
+        </p>
+        <div class="hero-actions in" style="--d:4">
+          <a class="glass-button primary-button" href="#projects">Lihat project <span>↗</span></a>
+          <a class="text-link" href="#contact">Hubungi saya <span>→</span></a>
+        </div>
+        <div class="hero-meta in" style="--d:5">
+          <span><b>01</b> CURIOSITY</span>
+          <span><b>02</b> CREATIVITY</span>
+          <span><b>03</b> CONSISTENCY</span>
+        </div>
+      </div>
+
+      <div class="hero-visual in" style="--d:2">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="shape shape-cube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="shape shape-orb" aria-hidden="true"></div>
+        <div class="photo-frame" id="photoFrame" aria-label="Foto profil. Geser untuk memindahkan, tahan untuk berubah.">
+          <img src="foto.jpg" width="900" height="1200" alt="Foto profil Muhammad Rizky Sahputra" class="profile-photo" id="profilePhoto" draggable="false"
+               onerror="this.style.display='none'; document.querySelector('.photo-fallback').style.display='grid';">
+          <div class="photo-fallback"><span>YTH</span></div>
+          <div class="ink-layer" aria-hidden="true"></div>
+        </div>
+        <div class="photo-caption"><span class="caption-dot"></span> THE PERSON BEHIND THE PROJECTS</div>
+        <p class="photo-hint" id="photoHint">↔ Geser &nbsp;·&nbsp; tahan foto untuk berubah</p>
+        <div class="floating-card">
+          <span class="floating-label">CURRENT FOCUS</span>
+          <strong>Learning &amp; Building</strong>
+          <span class="floating-sub">One idea at a time.</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="stack-strip" aria-label="Teknologi yang saya gunakan">
+      <div class="stack-track">
+        <span>JavaScript</span><span>Baileys</span><span>Telegram Bot API</span><span>HTML &amp; CSS</span><span>Pterodactyl</span><span>AI-Assisted Coding</span>
+        <span aria-hidden="true">JavaScript</span><span aria-hidden="true">Baileys</span><span aria-hidden="true">Telegram Bot API</span><span aria-hidden="true">HTML &amp; CSS</span><span aria-hidden="true">Pterodactyl</span><span aria-hidden="true">AI-Assisted Coding</span>
+      </div>
+    </div>
+    </div>
+
+    <section class="content-section section-shell panel" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / GET TO KNOW ME</p>
+        <h2>About <span>Me.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">Teknologi bukan cuma tentang apa yang bisa digunakan, tetapi juga tentang apa yang bisa diciptakan.</p>
+        <div class="about-detail">
+          <p>Perkenalkan, saya <strong>Muhammad Rizky Sahputra</strong>. Saya memiliki ketertarikan pada programming, pengembangan aplikasi, dan berbagai project digital.</p>
+          <p>Saya terbiasa belajar melalui praktik, mencoba pendekatan baru, serta memanfaatkan AI sebagai alat bantu untuk mengeksplorasi ide dan menyelesaikan tantangan. Saya percaya proses belajar yang konsisten adalah bagian penting dari setiap karya.</p>
+          <p>Website ini menjadi ruang untuk memperkenalkan diri, mendokumentasikan project, dan membagikan perjalanan saya di dunia teknologi.</p>
+          <div class="about-points">
+            <div><b>Learn by doing</b><span>Belajar lewat praktik langsung</span></div>
+            <div><b>Ship &amp; iterate</b><span>Rilis dulu, sempurnakan terus</span></div>
+            <div><b>AI as a partner</b><span>AI sebagai teman eksplorasi</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-shell panel" id="projects">
+      <div class="section-heading heading-row">
+        <div><p class="eyebrow">02 / THINGS I'VE BUILT</p><h2>Selected <span>Projects.</span></h2></div>
+        <p class="heading-aside">Ideas become real<br>when you start building.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>01 — BOT DEVELOPMENT</span><span class="status"><i></i>Active</span></div>
+          <div class="project-art art-bot"><div class="art-ring"></div><span>XEON<br>MD</span></div>
+          <div class="project-info">
+            <h3>Xeon MD</h3>
+            <p>Eksplorasi pengembangan bot WhatsApp dengan fitur-fitur praktis, struktur modular, dan pengalaman penggunaan yang terus disempurnakan.</p>
+            <div class="tag-list"><span>JavaScript</span><span>Baileys</span><span>Bot Development</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>02 — WEB DEVELOPMENT</span><span class="status"><i></i>Ongoing</span></div>
+          <div class="project-art art-web"><div class="mock-window"><i></i><i></i><i></i><div></div><b>BUILD<br>YOUR<br>IDEA.</b></div></div>
+          <div class="project-info">
+            <h3>Web Experiments</h3>
+            <p>Ruang eksperimen untuk membangun tampilan web, mencoba interaksi, dan mengembangkan ide menjadi pengalaman digital.</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>03 — CREATIVE WORKFLOW</span><span class="status"><i></i>Ongoing</span></div>
+          <div class="project-art art-ai"><div class="ai-core">AI</div><div class="ai-line line-a"></div><div class="ai-line line-b"></div><div class="ai-line line-c"></div></div>
+          <div class="project-info">
+            <h3>AI-Assisted Creation</h3>
+            <p>Memanfaatkan AI sebagai partner eksplorasi untuk menyusun ide, mempercepat proses belajar, dan membantu proses pengembangan project.</p>
+            <div class="tag-list"><span>AI Tools</span><span>Research</span><span>Problem Solving</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell panel" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">03 / WHAT I WORK WITH</p>
+        <h2>My <span>Skills.</span></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-intro"><h3>Always learning.<br><span>Always improving.</span></h3><p>Kemampuan yang terus saya pelajari dan kembangkan melalui latihan serta pengerjaan project.</p></div>
+        <div class="skill-list">
+          <div class="skill-item"><div><span>01</span><strong>Programming</strong></div><small>Menulis kode dan memahami logika program</small></div>
+          <div class="skill-item"><div><span>02</span><strong>Project Development</strong></div><small>Merancang dan membangun project digital</small></div>
+          <div class="skill-item"><div><span>03</span><strong>AI-Assisted Coding</strong></div><small>Menggunakan AI sebagai alat bantu pengembangan</small></div>
+          <div class="skill-item"><div><span>04</span><strong>Web &amp; Bot Development</strong></div><small>Mengeksplorasi website dan otomasi bot</small></div>
+          <div class="skill-item"><div><span>05</span><strong>Problem Solving</strong></div><small>Mencari solusi dan memperbaiki kendala project</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell panel" id="contact">
+      <p class="eyebrow">04 / HAVE AN IDEA?</p>
+      <h2>Let's make<br><span>something great.</span></h2>
+      <p class="contact-copy">Terbuka untuk bertukar ide, berbagi pengalaman, dan terhubung dengan sesama pencinta teknologi.</p>
+      <div class="social-buttons">
+        <a class="glass-button social-btn" href="https://t.me/RizkyIsCrime" target="_blank" rel="noopener noreferrer" aria-label="Telegram @RizkyIsCrime">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.7-7.9c.4-.3-.1-.5-.6-.2L6.7 13.3 2 11.8c-1-.3-1-1 .2-1.5L20.5 3.2c.9-.3 1.6.2 1.4 1.1Z"/></svg>
+          <span class="social-text"><small>TELEGRAM</small><strong>@RizkyIsCrime</strong></span>
+          <b class="social-arrow" aria-hidden="true">↗</b>
+        </a>
+        <a class="glass-button social-btn" href="https://instagram.com/Rizky_kakek01" target="_blank" rel="noopener noreferrer" aria-label="Instagram @Rizky_kakek01">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+          <span class="social-text"><small>INSTAGRAM</small><strong>@Rizky_kakek01</strong></span>
+          <b class="social-arrow" aria-hidden="true">↗</b>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <a class="brand" href="#home">YTH<span>.</span></a>
+    <p>Designed with curiosity. Built with purpose.</p>
+    <span>© <span id="year">2026</span> MUHAMMAD RIZKY SAHPUTRA</span>
+  </footer>
+
+  <nav class="pager-dots" id="pagerDots" aria-label="Halaman"></nav>
+  <button class="back-to-top glass-button" id="backToTop" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
